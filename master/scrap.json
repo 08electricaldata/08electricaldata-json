@@ -1,7 +1,7 @@
 {
   "sheetName": "SCRAP",
-  "updated": "2026-12-19T11:57:33.286Z",
-  "totalRecords": 14,
+  "updated": "2026-12-19T12:57:23.443Z",
+  "totalRecords": 15,
   "data": [
     {
       "W.O No": "454/27.09.19",
@@ -240,6 +240,23 @@
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "SCRAP",
       "rowNumber": 15
+    },
+    {
+      "W.O No": "556/26.11.26",
+      "kW": "1.1",
+      "Make": "BBL",
+      "Frame Size": "90 L",
+      "Mounting": "B3",
+      "RPM": "895",
+      "Sl No": "MB 0916A3",
+      "Voltage": "415",
+      "Equipment details": "LT MOTOR( COMP)",
+      "Area": "08",
+      "Storage": "R/W",
+      "Remarks": "R C SETY",
+      "Motor Location\nUpdate On": "Core damaged, Motor scrap.",
+      "Job Completion Date": "SCRAP",
+      "rowNumber": 16
     }
   ]
 }
