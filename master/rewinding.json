@@ -1,7 +1,7 @@
 {
   "sheetName": "R/W PENDING",
-  "updated": "2026-12-19T11:57:19.425Z",
-  "totalRecords": 46,
+  "updated": "2026-12-19T12:57:20.996Z",
+  "totalRecords": 41,
   "data": [
     {
       "W.O No": "455/21.09.20",
@@ -174,23 +174,6 @@
       "rowNumber": 11
     },
     {
-      "W.O No": "461/13.10.22",
-      "kW": 45,
-      "Make": "KEC",
-      "Frame Size": "225M",
-      "Mounting": "B3",
-      "RPM": 1475,
-      "Sl No": "92SPC11-01",
-      "Voltage": "415",
-      "Equipment details": "P#907B BAT-H",
-      "Area": "08",
-      "Storage": "R/W",
-      "Remarks": "B MURMU",
-      "Motor Location\nUpdate On": "R/W BY M/S MAITY. (1ST LOT)",
-      "Job Completion Date": "UP",
-      "rowNumber": 12
-    },
-    {
       "W.O No": "491/27.10.22",
       "kW": 55,
       "Make": "LS",
@@ -205,7 +188,7 @@
       "Remarks": "R C SETY",
       "Motor Location\nUpdate On": "RACK LOC - Z1/B. R/W BY M/S MAITY.",
       "Job Completion Date": "NS",
-      "rowNumber": 13
+      "rowNumber": 12
     },
     {
       "W.O No": "591/20.12.22",
@@ -222,7 +205,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "NS",
-      "rowNumber": 14
+      "rowNumber": 13
     },
     {
       "W.O No": "614/03.01.23",
@@ -239,7 +222,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "NS",
-      "rowNumber": 15
+      "rowNumber": 14
     },
     {
       "W.O No": "670/23.01.23",
@@ -256,7 +239,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "NS",
-      "rowNumber": 16
+      "rowNumber": 15
     },
     {
       "W.O No": "829/30.03.23",
@@ -273,7 +256,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "RACK LOC-V0/I\n24.11.23",
       "Job Completion Date": "NS",
-      "rowNumber": 17
+      "rowNumber": 16
     },
     {
       "W.O No": "835/31.10.23",
@@ -290,7 +273,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "NS",
-      "rowNumber": 18
+      "rowNumber": 17
     },
     {
       "W.O No": "031/13.04.23",
@@ -307,7 +290,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "NS",
-      "rowNumber": 19
+      "rowNumber": 18
     },
     {
       "W.O No": "057/19.04.23",
@@ -324,7 +307,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "OUT SOURCING  R/W.",
       "Job Completion Date": "UP",
-      "rowNumber": 20
+      "rowNumber": 19
     },
     {
       "W.O No": "097/10.05.23",
@@ -341,7 +324,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "STATOR, ROTOR, GREASE CUP DAMAGED",
       "Job Completion Date": "NS",
-      "rowNumber": 21
+      "rowNumber": 20
     },
     {
       "W.O No": "122/22.05.23",
@@ -358,7 +341,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "NS",
-      "rowNumber": 22
+      "rowNumber": 21
     },
     {
       "W.O No": "524/27.10.23",
@@ -375,7 +358,7 @@
       "Remarks": "B.MURMU",
       "Motor Location\nUpdate On": "LOCATION-I",
       "Job Completion Date": "NS",
-      "rowNumber": 23
+      "rowNumber": 22
     },
     {
       "W.O No": "591/25.11.23",
@@ -392,24 +375,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "RACK LOC - Z1/P,OUT SOURCING R/W BY MAITY (1ST LOT) ",
       "Job Completion Date": "UP",
-      "rowNumber": 24
-    },
-    {
-      "W.O No": "603/04.12.23",
-      "kW": "22",
-      "Make": "BBL",
-      "Frame Size": "180L",
-      "Mounting": "B3",
-      "RPM": "1470",
-      "Sl No": "L1308621",
-      "Voltage": "415",
-      "Equipment details": "P#915 BAT-H",
-      "Area": "08",
-      "Storage": "R/W",
-      "Remarks": "M BARIK",
-      "Motor Location\nUpdate On": "R/W BY M/S MAITY.(1ST LOT)",
-      "Job Completion Date": "UP",
-      "rowNumber": 25
+      "rowNumber": 23
     },
     {
       "W.O No": "765/24.02.24",
@@ -426,7 +392,7 @@
       "Remarks": "R C SETHY",
       "Motor Location\nUpdate On": "SHIFTED TO TRS ON 18.04.24",
       "Job Completion Date": "NS",
-      "rowNumber": 26
+      "rowNumber": 24
     },
     {
       "W.O No": "138/21.05.24",
@@ -443,7 +409,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "NS",
-      "rowNumber": 27
+      "rowNumber": 25
     },
     {
       "W.O No": "199/18.06.24",
@@ -460,7 +426,7 @@
       "Remarks": "B.MURMU",
       "Motor Location\nUpdate On": "RACL LOC-Z2/K",
       "Job Completion Date": "NS",
-      "rowNumber": 28
+      "rowNumber": 26
     },
     {
       "W.O No": "261/09.07.24",
@@ -477,7 +443,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "CORRIDOR RACK A-1",
       "Job Completion Date": "NS",
-      "rowNumber": 29
+      "rowNumber": 27
     },
     {
       "W.O No": "279/17.07.24",
@@ -494,7 +460,7 @@
       "Remarks": "B.MURMU",
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "NS",
-      "rowNumber": 30
+      "rowNumber": 28
     },
     {
       "W.O No": "459/25.09.24",
@@ -511,7 +477,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "COIL BURNT,VPI WINDING.(04.11.26)",
       "Job Completion Date": "PENDING",
-      "rowNumber": 31
+      "rowNumber": 29
     },
     {
       "W.O No": "795/22.01.25",
@@ -528,7 +494,7 @@
       "Remarks": "M MURMU",
       "Motor Location\nUpdate On": "RACK LOC - Z1/K.R/W BY M/S MAITY. (1st LOT)",
       "Job Completion Date": "UP",
-      "rowNumber": 32
+      "rowNumber": 30
     },
     {
       "W.O No": "233/18.07.25",
@@ -545,7 +511,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "LOCATION-Y0/E.08.05.26  M/S -MAITY.",
       "Job Completion Date": "UP",
-      "rowNumber": 33
+      "rowNumber": 31
     },
     {
       "W.O No": "320/19.08.25",
@@ -562,7 +528,7 @@
       "Remarks": "B.MURMU",
       "Motor Location\nUpdate On": "RACK LOC-V0/E",
       "Job Completion Date": "NS",
-      "rowNumber": 34
+      "rowNumber": 32
     },
     {
       "W.O No": "393/26.09.25",
@@ -579,7 +545,7 @@
       "Remarks": "M BARIK",
       "Motor Location\nUpdate On": "SHAFT SHEARED , TRMINAL BOX NOT AVAILABLE.",
       "Job Completion Date": "NS",
-      "rowNumber": 35
+      "rowNumber": 33
     },
     {
       "W.O No": "477/28.10.25",
@@ -596,7 +562,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "RACK LOC-Y3/R",
       "Job Completion Date": "NS",
-      "rowNumber": 36
+      "rowNumber": 34
     },
     {
       "W.O No": "513/13.11.25",
@@ -613,7 +579,7 @@
       "Remarks": "B.B.BEHERA",
       "Motor Location\nUpdate On": "RACK LOC-Y3/R",
       "Job Completion Date": "NS",
-      "rowNumber": 37
+      "rowNumber": 35
     },
     {
       "W.O No": "572/01.12.25",
@@ -630,7 +596,7 @@
       "Remarks": "R.C.SETHY",
       "Motor Location\nUpdate On": "RACK LOC-W0/O.BOTH  ENDSHIELDS WORN OUT(17.03.26)6319C3.",
       "Job Completion Date": "PENDING",
-      "rowNumber": 38
+      "rowNumber": 36
     },
     {
       "W.O No": "009/06.04.26",
@@ -647,7 +613,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "R/W BY M/S MAITY. (1st LOT)",
       "Job Completion Date": "NS",
-      "rowNumber": 39
+      "rowNumber": 37
     },
     {
       "W.O No": "041/17.04.26",
@@ -664,7 +630,7 @@
       "Remarks": "B.MURMU",
       "Motor Location\nUpdate On": "Y0/M",
       "Job Completion Date": "NS",
-      "rowNumber": 40
+      "rowNumber": 38
     },
     {
       "W.O No": "095/30.04.26",
@@ -681,7 +647,7 @@
       "Remarks": "M. BARIK",
       "Motor Location\nUpdate On": "R/W BY M/S MAITY. (1st LOT) 6316C3 BEARING NA.",
       "Job Completion Date": "PENDING",
-      "rowNumber": 41
+      "rowNumber": 39
     },
     {
       "W.O No": "100/02.05.26",
@@ -698,7 +664,7 @@
       "Remarks": "M. BARIK",
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "NS",
-      "rowNumber": 42
+      "rowNumber": 40
     },
     {
       "W.O No": "145/25.05.26",
@@ -715,24 +681,7 @@
       "Remarks": "SURAJ JAISWAL",
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "NS",
-      "rowNumber": 43
-    },
-    {
-      "W.O No": "159/30.05.26",
-      "kW": "75",
-      "Make": "MARATHON",
-      "Frame Size": "D280S",
-      "Mounting": "B3",
-      "RPM": "1480",
-      "Sl No": "29560264AS0009",
-      "Voltage": "415",
-      "Equipment details": "LIME HANDLING P-1166A",
-      "Area": "08",
-      "Storage": "R/W",
-      "Remarks": "M BARIK",
-      "Motor Location\nUpdate On": "08.07.26 SWG 18 NA(13.07.26)",
-      "Job Completion Date": "PENDING",
-      "rowNumber": 44
+      "rowNumber": 41
     },
     {
       "W.O No": "352/21.08.26",
@@ -749,41 +698,7 @@
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "NS",
-      "rowNumber": 45
-    },
-    {
-      "W.O No": "357/26.08.26",
-      "kW": "90",
-      "Make": "SIEMENS",
-      "Frame Size": "280 M",
-      "Mounting": "B3",
-      "RPM": "1485",
-      "Sl No": "1LA0284-4YA80Z",
-      "Voltage": "415",
-      "Equipment details": "P-1139",
-      "Area": "08",
-      "Storage": "R/W",
-      "Remarks": "RAVINDRA",
-      "Motor Location\nUpdate On": "EARTH FAUILT,07.09.26",
-      "Job Completion Date": "UP",
-      "rowNumber": 46
-    },
-    {
-      "W.O No": "506/27.10.26",
-      "kW": "110",
-      "Make": "KEC",
-      "Frame Size": "SC 315S",
-      "Mounting": "B3",
-      "RPM": "1480",
-      "Sl No": "129902039-2",
-      "Voltage": "415",
-      "Equipment details": "P-211(BAT-B)",
-      "Area": "08",
-      "Storage": "R/W",
-      "Remarks": "B.MURMU",
-      "Motor Location\nUpdate On": "",
-      "Job Completion Date": "NS",
-      "rowNumber": 47
+      "rowNumber": 42
     }
   ]
 }
