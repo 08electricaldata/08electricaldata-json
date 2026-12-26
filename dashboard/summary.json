@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:48:48.565Z",
+  "updated": "2026-12-26T11:18:28.270Z",
   "metrics": [
     {
       "key": "overdue_motors_oh",
@@ -9,7 +9,7 @@
     {
       "key": "overdue_motors_pm",
       "installed": 365,
-      "due": 124
+      "due": 121
     },
     {
       "key": "overdue_modules_pm",
