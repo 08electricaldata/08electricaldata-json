@@ -1,7 +1,7 @@
 {
   "sheetName": "O/H PENDING",
-  "updated": "2026-12-31T04:57:20.026Z",
-  "totalRecords": 31,
+  "updated": "2026-12-31T05:57:21.317Z",
+  "totalRecords": 32,
   "data": [
     {
       "W.O No": "896/19.03.18",
@@ -288,7 +288,7 @@
       "Area": "08",
       "Storage": "O/H",
       "Remarks": "S.JAISWAL",
-      "Motor Location\nUpdate On": "SHAFT DE BEARING POSSITION WORNOUT , DE ENSHIELD WORNOUT.",
+      "Motor Location\nUpdate On": "SHAFT DE BEARING POSSITION WORNOUT , DE ENSHIELD WORNOUT. 6th Lot by Delmet ",
       "Job Completion Date": "PENDING",
       "rowNumber": 18
     },
@@ -493,7 +493,7 @@
       "Storage": "O/H",
       "Remarks": "B.MURMU",
       "Motor Location\nUpdate On": "",
-      "Job Completion Date": "NS",
+      "Job Completion Date": "UP",
       "rowNumber": 30
     },
     {
@@ -529,6 +529,23 @@
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "NS",
       "rowNumber": 32
+    },
+    {
+      "W.O No": "600/24.12.26",
+      "kW": "2.2",
+      "Make": "BBL",
+      "Frame Size": "100 L",
+      "Mounting": "B3",
+      "RPM": "1430",
+      "Sl No": "NA",
+      "Voltage": "415",
+      "Equipment details": "AGT-1173",
+      "Area": "08",
+      "Storage": "O/H",
+      "Remarks": "B.MURMU",
+      "Motor Location\nUpdate On": "",
+      "Job Completion Date": "NS",
+      "rowNumber": 33
     }
   ]
 }
