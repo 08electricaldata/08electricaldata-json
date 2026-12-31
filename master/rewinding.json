@@ -1,7 +1,7 @@
 {
   "sheetName": "R/W PENDING",
-  "updated": "2026-12-31T04:57:18.523Z",
-  "totalRecords": 41,
+  "updated": "2026-12-31T05:57:19.040Z",
+  "totalRecords": 43,
   "data": [
     {
       "W.O No": "455/21.09.20",
@@ -526,8 +526,8 @@
       "Area": "08",
       "Storage": "R/W",
       "Remarks": "B.MURMU",
-      "Motor Location\nUpdate On": "RACK LOC-V0/E",
-      "Job Completion Date": "NS",
+      "Motor Location\nUpdate On": "RACK LOC-V0/E.19.12.26",
+      "Job Completion Date": "UP",
       "rowNumber": 32
     },
     {
@@ -699,6 +699,40 @@
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "NS",
       "rowNumber": 42
+    },
+    {
+      "W.O No": "594/21.12.26",
+      "kW": "3.7",
+      "Make": "ABB",
+      "Frame Size": "M2BA 112 M4",
+      "Mounting": "B3",
+      "RPM": "1425",
+      "Sl No": "864642",
+      "Voltage": "415",
+      "Equipment details": "CONV-1036 B",
+      "Area": "08",
+      "Storage": "R/W",
+      "Remarks": "B MURMU",
+      "Motor Location\nUpdate On": "",
+      "Job Completion Date": "NS",
+      "rowNumber": 43
+    },
+    {
+      "W.O No": "603/26.12.26",
+      "kW": "15",
+      "Make": "CG",
+      "Frame Size": "ND160L",
+      "Mounting": "B3",
+      "RPM": "1465",
+      "Sl No": "15KE4",
+      "Voltage": "415",
+      "Equipment details": "P-913(BAT-I)",
+      "Area": "08",
+      "Storage": "R/W",
+      "Remarks": "B MURMU",
+      "Motor Location\nUpdate On": "",
+      "Job Completion Date": "NS",
+      "rowNumber": 44
     }
   ]
 }
