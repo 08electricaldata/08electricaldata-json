@@ -1,7 +1,7 @@
 {
   "sheetName": "O/H PENDING",
-  "updated": "2027-01-02T11:57:18.774Z",
-  "totalRecords": 32,
+  "updated": "2027-01-02T12:57:18.800Z",
+  "totalRecords": 31,
   "data": [
     {
       "W.O No": "896/19.03.18",
@@ -391,7 +391,7 @@
       "Storage": "O/H",
       "Remarks": "B MURMU",
       "Motor Location\nUpdate On": "",
-      "Job Completion Date": "NS",
+      "Job Completion Date": "UP",
       "rowNumber": 24
     },
     {
@@ -497,23 +497,6 @@
       "rowNumber": 30
     },
     {
-      "W.O No": "573/08.12.26",
-      "kW": "90",
-      "Make": "NGEF",
-      "Frame Size": "AMW 280 M4H1",
-      "Mounting": "B3",
-      "RPM": "1485",
-      "Sl No": "144 328 19   ",
-      "Voltage": "415",
-      "Equipment details": "BAT-D P=203",
-      "Area": "08",
-      "Storage": "O/H",
-      "Remarks": "M BARIK",
-      "Motor Location\nUpdate On": "11.12.26",
-      "Job Completion Date": "UP",
-      "rowNumber": 31
-    },
-    {
       "W.O No": "577/10.12.26",
       "kW": "275",
       "Make": "ALSTOM",
@@ -527,8 +510,8 @@
       "Storage": "O/H",
       "Remarks": "B.MURMU",
       "Motor Location\nUpdate On": "",
-      "Job Completion Date": "NS",
-      "rowNumber": 32
+      "Job Completion Date": "UP",
+      "rowNumber": 31
     },
     {
       "W.O No": "600/24.12.26",
@@ -545,7 +528,7 @@
       "Remarks": "B.MURMU",
       "Motor Location\nUpdate On": "",
       "Job Completion Date": "NS",
-      "rowNumber": 33
+      "rowNumber": 32
     }
   ]
 }
