@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:51:41.642Z",
+  "updated": "2027-01-02T07:05:19.258Z",
   "rows": [
     {
       "id": "BAT_A-COMMON",
@@ -2798,11 +2798,15 @@
     },
     {
       "id": "TANKAGE-AGITATOR-765A",
-      "drawings": []
+      "drawings": [
+        "https://drive.google.com/file/d/1idwLr5qH7ljiH6sKMoLyXqWu3tyALBfw/view?usp=sharing"
+      ]
     },
     {
       "id": "TANKAGE-AGITATOR-765B",
-      "drawings": []
+      "drawings": [
+        "https://drive.google.com/file/d/1idwLr5qH7ljiH6sKMoLyXqWu3tyALBfw/view?usp=sharing"
+      ]
     },
     {
       "id": "TANKAGE-COMMON",
@@ -2974,19 +2978,27 @@
     },
     {
       "id": "TANKAGE-P-575",
-      "drawings": []
+      "drawings": [
+        "https://drive.google.com/file/d/1xieSTcAn1VxcQ-B9KGjhGnsaMlkI7gqh/view?usp=sharing"
+      ]
     },
     {
       "id": "TANKAGE-P-576",
-      "drawings": []
+      "drawings": [
+        "https://drive.google.com/file/d/1_eBj8etihVv4LyFLLHul71FQf_vwcQPy/view?usp=sharing"
+      ]
     },
     {
       "id": "TANKAGE-P-577",
-      "drawings": []
+      "drawings": [
+        "https://drive.google.com/file/d/1KPW77i-pgxfu4WOgqQa3h2k3txgHFNzP/view?usp=sharing"
+      ]
     },
     {
       "id": "TANKAGE-P-578",
-      "drawings": []
+      "drawings": [
+        "https://drive.google.com/file/d/1_eBj8etihVv4LyFLLHul71FQf_vwcQPy/view?usp=sharing"
+      ]
     },
     {
       "id": "TANKAGE-P-579",
@@ -3002,15 +3014,21 @@
     },
     {
       "id": "TANKAGE-P-775",
-      "drawings": []
+      "drawings": [
+        "https://drive.google.com/file/d/1xieSTcAn1VxcQ-B9KGjhGnsaMlkI7gqh/view?usp=sharing"
+      ]
     },
     {
       "id": "TANKAGE-P-776",
-      "drawings": []
+      "drawings": [
+        "https://drive.google.com/file/d/1xieSTcAn1VxcQ-B9KGjhGnsaMlkI7gqh/view?usp=sharing"
+      ]
     },
     {
       "id": "TANKAGE-P-777",
-      "drawings": []
+      "drawings": [
+        "https://drive.google.com/file/d/1xieSTcAn1VxcQ-B9KGjhGnsaMlkI7gqh/view?usp=sharing"
+      ]
     },
     {
       "id": "TANKAGE-P-779A",
@@ -3042,11 +3060,15 @@
     },
     {
       "id": "TANKAGE-P-785A",
-      "drawings": []
+      "drawings": [
+        "https://drive.google.com/file/d/1ycoxt5f6XgXPlFucAPiLbjVnQNubSce0/view?usp=sharing"
+      ]
     },
     {
       "id": "TANKAGE-P-785B",
-      "drawings": []
+      "drawings": [
+        "https://drive.google.com/file/d/1ycoxt5f6XgXPlFucAPiLbjVnQNubSce0/view?usp=sharing"
+      ]
     },
     {
       "id": "TANKAGE-PMCC-388",
