@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T11:04:57.014Z",
+  "updated": "2027-01-02T11:35:28.112Z",
   "rows": [
     {
       "id": "BAT_A-COMMON",
@@ -641,7 +641,9 @@
     },
     {
       "id": "BAT_E-P-910",
-      "drawings": []
+      "drawings": [
+        "https://drive.google.com/file/d/1qcJETM1l4_j_F4VDUCwKEEnXLb1pRflq/view?usp=sharing"
+      ]
     },
     {
       "id": "BAT_E-P-911",
@@ -779,7 +781,9 @@
     },
     {
       "id": "BAT_F-P-910",
-      "drawings": []
+      "drawings": [
+        "https://drive.google.com/file/d/1qcJETM1l4_j_F4VDUCwKEEnXLb1pRflq/view?usp=sharing"
+      ]
     },
     {
       "id": "BAT_F-P-911",
